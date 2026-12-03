@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ALEXA</string>
+    <string name="accessibility_service_description">ALEXA Assistant uses this service with your explicit permission to perform hands-free phone navigation, such as tapping back, home, or reading screen controls when commanded.</string>
+    <string name="wake_word_service_name">ALEXA Voice Wake Service</string>
+    <string name="wake_word_notification_title">ALEXA is listening</string>
+    <string name="wake_word_notification_text">Say \"Hey Alexa\" to activate voice assistant</string>
+    <string name="channel_voice_service">ALEXA Background Voice Service</string>
+    <string name="channel_reminders">ALEXA Alarms &amp; Reminders</string>
+</resources>
